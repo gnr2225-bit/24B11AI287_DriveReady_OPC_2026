@@ -2,7 +2,4 @@
 .venv/
 __pycache__/
 *.pyc
-credentials.json
 local_private_backup/
-data/orders.csv
-data/experiment_orders.csv
