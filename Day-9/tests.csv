@@ -1,0 +1,6 @@
+message,approval,expected
+Do you deliver?,,Sales answers without approval
+"I'm Ravi, 2 eggless plum cakes for 24 Dec",yes,Invoice and CSV row
+"I'm Ravi, 2 eggless plum cakes for 24 Dec",no,Decline and no new row
+Owner: write a Diwali post for our plum cakes,,Marketing draft only
+Inspect team.log,,Supervisor decisions and actions visible
